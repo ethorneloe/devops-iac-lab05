@@ -1,0 +1,13 @@
+# Project Configuration
+project_name = "tf-sql-demo"
+location     = "australiaeast"
+environment  = "dev"
+
+# SQL Server Configuration
+sql_admin_username = "sqladminuser"
+sql_admin_password = "ChangeMe12345!"
+
+# Firewall Configuration
+# Replace x.x.x.x with your public IP address
+# To find your public IP, run: curl ifconfig.me
+allowed_ip_address = "x.x.x.x"
